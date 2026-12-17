@@ -6,7 +6,7 @@ namespace CarRental.API.Tests;
 
 public sealed class RentalApiFactory : WebApplicationFactory<Program>
 {
-    // A keeper connection preserves the named database between request scopes.
+    // Keep the in-memory database alive between requests.
     private readonly SqliteConnection _keeper = new(
         $"Data Source={Guid.NewGuid():N};Mode=Memory;Cache=Shared;Pooling=False");
 

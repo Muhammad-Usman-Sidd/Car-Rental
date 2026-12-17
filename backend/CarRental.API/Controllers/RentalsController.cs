@@ -15,7 +15,7 @@ public sealed class RentalsController(GetRentalsService list, GetRentalByBooking
     [HttpGet]
     public async Task<ActionResult<RentalResponse[]>> List([FromQuery] RentalStatus? status, CancellationToken ct)
     {
-        // Enum binding also accepts numbers and combines comma-separated names.
+        // ASP.NET can read multiple status names as one value.
         var suppliedStatus = Request.Query["status"].ToString();
         if (status.HasValue && !string.Equals(suppliedStatus, status.Value.ToString(), StringComparison.OrdinalIgnoreCase))
         {

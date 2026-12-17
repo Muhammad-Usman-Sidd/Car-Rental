@@ -2,7 +2,7 @@ $ErrorActionPreference = 'Stop'
 $api = 'http://localhost:5080/api/rentals'
 $existing = (Invoke-RestMethod $api).bookingNumber
 
-# Booking, plate, category, days ago, delivery odometer, return hours and distance (if returned)
+# Booking, plate, category, days ago, starting km, optional hours and km driven
 $examples = @(
     @('BK-1045', 'LNX 284', 'SmallCar', 1, 15280),
     @('BK-1044', 'TRK 912', 'Truck', 1, 42100, 6, 32),

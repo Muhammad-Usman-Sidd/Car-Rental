@@ -34,7 +34,7 @@ public sealed class RentalRepository(RentalDbContext db) : IRentalRepository
         catch (DbUpdateException ex) when (ex.InnerException is SqliteException
             { SqliteExtendedErrorCode: SqlitePrimaryKeyViolation or SqliteUniqueViolation })
         {
-            // A concurrent insert can win after the initial booking check.
+            // Another request may have saved this booking first.
             throw new RentalConflictException("This booking number is already registered.");
         }
     }
