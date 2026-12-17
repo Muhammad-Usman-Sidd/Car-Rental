@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/CarRental.API/CarRental.API.csproj" />
+    <Project Path="backend/CarRental.Application/CarRental.Application.csproj" />
+    <Project Path="backend/CarRental.Domain/CarRental.Domain.csproj" />
+    <Project Path="backend/CarRental.Infrastructure/CarRental.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/backend/tests/">
+    <Project Path="backend/tests/CarRental.API.Tests/CarRental.API.Tests.csproj" />
+    <Project Path="backend/tests/CarRental.Application.Tests/CarRental.Application.Tests.csproj" />
+    <Project Path="backend/tests/CarRental.Domain.Tests/CarRental.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
